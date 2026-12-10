@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مواهب أكاديمي</title>
+<meta name="claude:search" content="موقع تجريبي لأكاديمية كورسات أونلاين اسمها مواهب أكاديمي، من عدة صفحات: الرئيسية، من نحن، الكورسات، تواصل معنا. التصميم داكن بألوان الأسود الفاحم والأزرق السماوي والوردي النيون. فيه فلترة كورسات ونموذج تسجيل ونموذج تواصل، وهو نموذج لمواقع الأكاديميات ومنصات التعليم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<!-- ملف الـ CSS (الشكل) بيتربط هنا. لازم يكون في نفس المجلد -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- الهيدر: اللوجو والقائمة العلوية. الروابط زي #home بتغيّر الصفحة المعروضة -->
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home"><i>م</i> مواهب أكاديمي</a>
+  <nav id="nav" aria-label="القائمة الرئيسية">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#courses">الكورسات</a><a href="#connect">تواصل معنا</a>
+  </nav>
+</div></header>
+
+<!-- المحتوى الرئيسي: كل صفحة في الموقع عبارة عن section بكلاس page -->
+<main class="wrap">
+<section class="page" id="home">
+  <div class="hero">
+    <div>
+      <h1>طوّر مهاراتك، وابنِ مستقبلك المهني</h1>
+      <p>كورسات عملية باللغة العربية يقدمها مدربون يعملون في السوق. تعلّم خطوة بخطوة وانتهِ بمشروع حقيقي تضيفه إلى أعمالك.</p>
+      <div class="btns"><a class="btn rose" href="#courses">تصفّح الكورسات</a><a class="btn line" href="#about">تعرّف علينا</a></div>
+    </div>
+    <div class="orb" aria-hidden="true"><div><span><b>+2,500</b>طالب بدأ معنا</span></div></div>
+  </div>
+  <div class="stats">
+    <div><span class="num">12</span><br><span>كورس في 5 مجالات</span></div>
+    <div><span class="num">+2,500</span><br><span>طالب وطالبة</span></div>
+    <div><span class="num">4.8</span><br><span>متوسط تقييم الكورسات</span></div>
+    <div><span class="num">+15</span><br><span>مدرب من السوق</span></div>
+  </div>
+  <h2 class="t">كورسات مختارة</h2>
+  <p class="sub">البداية الأنسب لو لسه بتختار مجالك.</p>
+  <div class="grid" id="featured"></div>
+  <div class="cta"><div><h2>جاهز تبدأ؟</h2><div>سجّل في أول كورس وابدأ اليوم.</div></div><a class="btn rose" href="#courses">اختر كورسك</a></div>
+</section>
+
+<!-- صفحة من نحن -->
+<section class="page" id="about">
+  <h2 class="t">من نحن</h2>
+  <p class="sub">بدأت مواهب أكاديمي من فكرة بسيطة: التعليم المهني يجب أن يكون عملياً وواضحاً ومناسباً لوقتك.</p>
+  <div class="split">
+    <div class="vals">
+      <div><b>تعلّم بالتطبيق</b><span>كل كورس ينتهي بمشروع عملي، لا بحفظ معلومات.</span></div>
+      <div><b>مدربون من الميدان</b><span>نختار مدربين يعملون فعلياً في المجال الذي يدرّسونه.</span></div>
+      <div><b>دعم مستمر</b><span>مجموعة متابعة لكل دفعة للإجابة عن أسئلتك.</span></div>
+    </div>
+    <div class="info">
+      <div><b>رؤيتنا</b><span>أن يجد كل شخص موهوب طريقاً واضحاً إلى مهنة يحبها.</span></div>
+      <div><b>رسالتنا</b><span>تقديم محتوى عربي عالي الجودة بسعر مناسب.</span></div>
+    </div>
+  </div>
+  <h2 class="t" style="margin-top:46px">فريق التدريس</h2>
+  <div class="team" id="team"></div>
+</section>
+
+<!-- صفحة الكورسات. الكروت بتتعمل من ملف script.js جوه الـ div اللي id بتاعه grid -->
+<section class="page" id="courses">
+  <h2 class="t">الكورسات</h2>
+  <p class="sub">اختر المجال، وابحث عن الكورس المناسب لمستواك.</p>
+  <div class="bar" id="chips" role="group" aria-label="فلترة حسب المجال"></div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</section>
+
+<!-- صفحة تواصل معنا: نموذج + بيانات التواصل -->
+<section class="page" id="connect">
+  <h2 class="t">تواصل معنا</h2>
+  <p class="sub">اكتب لنا وسنرد عليك خلال يوم عمل.</p>
+  <div class="split">
+    <div>
+      <form class="f" id="cf">
+        <label>الاسم<input id="cn" required autocomplete="name"></label>
+        <label>رقم الواتساب<input id="cp" required inputmode="tel" autocomplete="tel"></label>
+        <label>مهتم بمجال<select id="ci"><option>برمجة</option><option>محاسبة</option><option>تسويق</option><option>تصميم</option><option>لغات</option></select></label>
+        <label>رسالتك<textarea id="cm"></textarea></label>
+        <div style="margin-top:16px"><button class="btn rose" type="submit">إرسال</button></div>
+      </form>
+      <div class="ok" id="cok" hidden></div>
+    </div>
+    <div class="info">
+      <div><b>البريد الإلكتروني</b><span>info@mawaheb.example</span></div>
+      <div><b>الواتساب</b><span>+20 100 000 0000</span></div>
+      <div><b>مواعيد الرد</b><span>من السبت إلى الخميس، 10 صباحاً حتى 8 مساءً</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر في آخر كل الصفحات -->
+<footer><div class="wrap"><span>مواهب أكاديمي © 2026، موقع تجريبي للعرض فقط</span><span>سياسة الخصوصية • الشروط والأحكام</span></div></footer>
+
+<!-- نافذة التسجيل في الكورس. بتتفتح لما تضغط زر سجّل -->
+<dialog id="dlg" aria-labelledby="dt">
+  <h3 id="dt">التسجيل في الكورس</h3>
+  <div class="meta" id="dn" style="color:var(--muted)"></div>
+  <form class="f" id="rf">
+    <label>الاسم<input id="nm" required autocomplete="name"></label>
+    <label>رقم الواتساب<input id="ph" required inputmode="tel" autocomplete="tel"></label>
+    <div class="row"><button class="btn rose" type="submit">تأكيد التسجيل</button><button class="btn line" type="button" id="cl">إلغاء</button></div>
+  </form>
+  <div class="ok" id="ok" hidden></div>
+</dialog>
+
+<!-- ملف الـ JavaScript (الحركة). بيتحط في الآخر عشان العناصر تكون اتحمّلت -->
+<script src="script.js"></script>
+</body>
+</html>
